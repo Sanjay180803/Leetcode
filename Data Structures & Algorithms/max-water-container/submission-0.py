@@ -3,15 +3,13 @@ class Solution:
         i,j=0,len(heights)-1
         area=0
         while i<j:
-            ar=min(heights[j],heights[i])*(j-i)
+            ar=min(heights[i],heights[j])*(j-i)
+            print(ar)
             area=max(ar,area)
-            if heights[j]<heights[i]:
-                j=j-1
-            else:
+            if heights[i]<heights[j]:
                 i=i+1
-            
+            else:
+                j=j-1
         return area
-
-        
 
         
